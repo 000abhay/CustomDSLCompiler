@@ -1,0 +1,46 @@
+2025-05-21 21:15:10,332 [INFO]  * Restarting with stat
+2025-05-21 21:15:12,792 [WARNING]  * Debugger is active!
+2025-05-21 21:15:12,805 [INFO]  * Debugger PIN: 518-406-314
+2025-05-21 21:15:12,975 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-05-21 21:15:22,134 [INFO] 127.0.0.1 - - [21/May/2025 21:15:22] "GET / HTTP/1.1" 200 -
+2025-05-21 21:15:22,608 [INFO] 127.0.0.1 - - [21/May/2025 21:15:22] "GET /styles.css HTTP/1.1" 200 -
+2025-05-21 21:15:22,614 [INFO] 127.0.0.1 - - [21/May/2025 21:15:22] "GET /script.js HTTP/1.1" 200 -
+2025-05-21 21:15:23,537 [INFO] 127.0.0.1 - - [21/May/2025 21:15:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-21 21:17:15,064 [INFO] Received DSL Script:
+DROP 'id';
+SAVE;
+2025-05-21 21:17:15,133 [ERROR] Processing error: list index out of range
+2025-05-21 21:17:15,159 [INFO] 127.0.0.1 - - [21/May/2025 21:17:15] "[35m[1mPOST /run-script HTTP/1.1[0m" 500 -
+2025-05-21 21:18:20,927 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+RENAME 'host_Popularity_percentage' TO 'test';
+SAVE 'processed_data.csv';
+2025-05-21 21:18:23,978 [INFO] Saved processed file: backend\processed\processed_data.csv
+2025-05-21 21:18:23,996 [INFO] 127.0.0.1 - - [21/May/2025 21:18:23] "POST /run-script HTTP/1.1" 200 -
+2025-05-21 21:18:25,720 [INFO] 127.0.0.1 - - [21/May/2025 21:18:25] "GET /download/processed_data.csv HTTP/1.1" 200 -
+2025-05-21 21:19:05,005 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+RENAME 'host_Popularity_percentage' TO 'test';
+SAVE 'processed_data.csv';
+2025-05-21 21:19:08,187 [INFO] Saved processed file: backend\processed\processed_data.csv
+2025-05-21 21:19:08,203 [INFO] 127.0.0.1 - - [21/May/2025 21:19:08] "POST /run-script HTTP/1.1" 200 -
+2025-05-21 21:19:10,676 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+RENAME 'host_Popularity_percentage' TO 'test';
+SAVE 'processed_data.csv';
+2025-05-21 21:19:12,645 [INFO] 127.0.0.1 - - [21/May/2025 21:19:12] "GET /download/processed_data.csv HTTP/1.1" 200 -
+2025-05-21 21:19:14,576 [INFO] Saved processed file: backend\processed\processed_data.csv
+2025-05-21 21:19:14,606 [INFO] 127.0.0.1 - - [21/May/2025 21:19:14] "POST /run-script HTTP/1.1" 200 -
+2025-05-21 21:20:35,174 [INFO]  * Detected change in 'd:\\Projects\\DataScript_Compiler - v3\\backend\\app.py', reloading
+2025-05-21 21:20:35,485 [INFO]  * Restarting with stat
+2025-05-21 21:20:44,539 [WARNING]  * Debugger is active!
+2025-05-21 21:20:44,542 [INFO]  * Debugger PIN: 518-406-314
+2025-05-21 21:20:44,725 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-05-21 21:20:46,139 [INFO] 127.0.0.1 - - [21/May/2025 21:20:46] "GET /download/processed_data.csv HTTP/1.1" 200 -
+2025-05-21 21:21:06,348 [INFO] 127.0.0.1 - - [21/May/2025 21:21:06] "GET / HTTP/1.1" 200 -
+2025-05-21 21:21:06,447 [INFO] 127.0.0.1 - - [21/May/2025 21:21:06] "GET /styles.css HTTP/1.1" 200 -
+2025-05-21 21:21:06,451 [INFO] 127.0.0.1 - - [21/May/2025 21:21:06] "GET /script.js HTTP/1.1" 200 -
+2025-05-21 21:21:06,884 [INFO] 127.0.0.1 - - [21/May/2025 21:21:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -

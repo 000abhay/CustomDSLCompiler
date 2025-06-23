@@ -1,0 +1,659 @@
+2025-05-21 21:25:08,851 [INFO]  * Restarting with stat
+2025-05-21 21:25:11,279 [WARNING]  * Debugger is active!
+2025-05-21 21:25:11,286 [INFO]  * Debugger PIN: 518-406-314
+2025-05-21 21:25:11,413 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-05-21 21:25:15,126 [INFO] 127.0.0.1 - - [21/May/2025 21:25:15] "[36mGET / HTTP/1.1[0m" 304 -
+2025-05-21 21:25:15,211 [INFO] 127.0.0.1 - - [21/May/2025 21:25:15] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-05-21 21:25:15,221 [INFO] 127.0.0.1 - - [21/May/2025 21:25:15] "GET /script.js HTTP/1.1" 200 -
+2025-05-21 21:25:15,417 [INFO] 127.0.0.1 - - [21/May/2025 21:25:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-21 21:27:53,107 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v3\\backend\\utils\\dsl_parser.py', reloading
+2025-05-21 21:27:53,300 [INFO]  * Restarting with stat
+2025-05-21 21:27:56,458 [WARNING]  * Debugger is active!
+2025-05-21 21:27:56,466 [INFO]  * Debugger PIN: 518-406-314
+2025-05-21 21:27:56,568 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-05-21 21:28:01,501 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v3\\backend\\utils\\dsl_parser.py', reloading
+2025-05-21 21:28:01,727 [INFO]  * Restarting with stat
+2025-05-21 21:28:04,581 [WARNING]  * Debugger is active!
+2025-05-21 21:28:04,596 [INFO]  * Debugger PIN: 518-406-314
+2025-05-21 21:28:04,710 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-05-21 21:28:10,112 [INFO] 127.0.0.1 - - [21/May/2025 21:28:10] "[36mGET / HTTP/1.1[0m" 304 -
+2025-05-21 21:28:10,154 [INFO] 127.0.0.1 - - [21/May/2025 21:28:10] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-05-21 21:28:10,161 [INFO] 127.0.0.1 - - [21/May/2025 21:28:10] "GET /script.js HTTP/1.1" 200 -
+2025-05-21 21:28:40,475 [INFO] Received DSL Script:
+LOAD 'output.csv';
+DROP 'id';
+SAVE 'out.csv'
+2025-05-21 21:28:43,360 [INFO] Saved processed file: backend\processed\processed_0e07430f-d2b4-49ea-9cea-7cfe732aea48.csv
+2025-05-21 21:28:43,385 [INFO] 127.0.0.1 - - [21/May/2025 21:28:43] "POST /run-script HTTP/1.1" 200 -
+2025-05-21 21:28:50,205 [INFO] 127.0.0.1 - - [21/May/2025 21:28:50] "GET /download/processed_0e07430f-d2b4-49ea-9cea-7cfe732aea48.csv HTTP/1.1" 200 -
+2025-05-21 21:31:49,736 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v3\\backend\\lexer.py', reloading
+2025-05-21 21:31:49,958 [INFO]  * Restarting with stat
+2025-05-21 21:31:53,201 [WARNING]  * Debugger is active!
+2025-05-21 21:31:53,206 [INFO]  * Debugger PIN: 518-406-314
+2025-05-21 21:31:53,390 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-05-21 21:33:33,256 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v3\\backend\\test_dsl.py', reloading
+2025-05-21 21:33:33,587 [INFO]  * Restarting with stat
+2025-05-21 21:33:36,392 [WARNING]  * Debugger is active!
+2025-05-21 21:33:36,403 [INFO]  * Debugger PIN: 518-406-314
+2025-05-21 21:33:36,531 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-05-21 21:33:54,092 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v3\\backend\\parser.py', reloading
+2025-05-21 21:33:54,212 [INFO]  * Restarting with stat
+2025-05-21 21:33:56,988 [WARNING]  * Debugger is active!
+2025-05-21 21:33:56,998 [INFO]  * Debugger PIN: 518-406-314
+2025-05-21 21:33:57,164 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-05-21 21:33:57,255 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v3\\backend\\utils\\dsl_processor.py', reloading
+2025-05-21 21:33:57,454 [INFO]  * Restarting with stat
+2025-05-21 21:34:01,045 [WARNING]  * Debugger is active!
+2025-05-21 21:34:01,054 [INFO]  * Debugger PIN: 518-406-314
+2025-05-21 21:34:01,147 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-05-21 21:34:06,100 [INFO] Received DSL Script:
+LOAD 'output.csv';
+DROP 'id';
+SAVE 'out.csv'
+2025-05-21 21:34:08,987 [INFO] Saved processed file: backend\processed\processed_cbc8f9f5-5062-4c3d-815e-629a248901d3.csv
+2025-05-21 21:34:08,993 [INFO] 127.0.0.1 - - [21/May/2025 21:34:08] "POST /run-script HTTP/1.1" 200 -
+2025-05-21 21:34:16,349 [INFO] 127.0.0.1 - - [21/May/2025 21:34:16] "GET /download/processed_cbc8f9f5-5062-4c3d-815e-629a248901d3.csv HTTP/1.1" 200 -
+2025-06-23 09:12:45,600 [INFO]  * Restarting with stat
+2025-06-23 09:12:46,266 [WARNING]  * Debugger is active!
+2025-06-23 09:12:46,281 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:12:46,357 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:12:52,079 [INFO] 127.0.0.1 - - [23/Jun/2025 09:12:52] "GET / HTTP/1.1" 200 -
+2025-06-23 09:12:52,184 [INFO] 127.0.0.1 - - [23/Jun/2025 09:12:52] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 09:12:52,189 [INFO] 127.0.0.1 - - [23/Jun/2025 09:12:52] "GET /script.js HTTP/1.1" 200 -
+2025-06-23 09:12:52,642 [INFO] 127.0.0.1 - - [23/Jun/2025 09:12:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 09:15:31,727 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+RENAME 'Publication_Time' TO 'Time';
+FILTER 'Number_of_Ads > 1';
+SAVE 'processed_data.csv';
+2025-06-23 09:15:32,172 [INFO] Saved processed file: backend\processed\processed_2a5b1082-029a-413d-8db5-9ec2f46ebe76.csv
+2025-06-23 09:15:32,188 [INFO] 127.0.0.1 - - [23/Jun/2025 09:15:32] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:15:34,211 [INFO] 127.0.0.1 - - [23/Jun/2025 09:15:34] "GET /download/processed_2a5b1082-029a-413d-8db5-9ec2f46ebe76.csv HTTP/1.1" 200 -
+2025-06-23 09:20:02,353 [INFO]  * Restarting with stat
+2025-06-23 09:20:03,081 [WARNING]  * Debugger is active!
+2025-06-23 09:20:03,081 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:20:03,149 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:20:06,856 [INFO] 127.0.0.1 - - [23/Jun/2025 09:20:06] "GET / HTTP/1.1" 200 -
+2025-06-23 09:20:07,193 [INFO] 127.0.0.1 - - [23/Jun/2025 09:20:07] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 09:20:07,203 [INFO] 127.0.0.1 - - [23/Jun/2025 09:20:07] "GET /script.js HTTP/1.1" 200 -
+2025-06-23 09:20:07,422 [INFO] 127.0.0.1 - - [23/Jun/2025 09:20:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 09:20:59,837 [INFO] 127.0.0.1 - - [23/Jun/2025 09:20:59] "[33mGET /Documentation.txt HTTP/1.1[0m" 404 -
+2025-06-23 09:22:13,429 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:22:13,547 [INFO]  * Restarting with stat
+2025-06-23 09:22:14,239 [WARNING]  * Debugger is active!
+2025-06-23 09:22:14,247 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:22:14,311 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:22:58,015 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:22:58,120 [INFO]  * Restarting with stat
+2025-06-23 09:22:58,848 [WARNING]  * Debugger is active!
+2025-06-23 09:22:58,848 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:22:58,911 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:23:08,549 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:23:08,649 [INFO]  * Restarting with stat
+2025-06-23 09:23:09,366 [WARNING]  * Debugger is active!
+2025-06-23 09:23:09,375 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:23:09,448 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:23:13,504 [INFO] 127.0.0.1 - - [23/Jun/2025 09:23:13] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:23:13,597 [INFO] 127.0.0.1 - - [23/Jun/2025 09:23:13] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:23:13,597 [INFO] 127.0.0.1 - - [23/Jun/2025 09:23:13] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:23:13,715 [INFO] 127.0.0.1 - - [23/Jun/2025 09:23:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 09:23:17,229 [INFO] 127.0.0.1 - - [23/Jun/2025 09:23:17] "[33mGET /Documentation.txt HTTP/1.1[0m" 404 -
+2025-06-23 09:23:40,847 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:23:40,847 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:23:40,847 [INFO] 127.0.0.1 - - [23/Jun/2025 09:23:40] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:24:12,433 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:24:12,539 [INFO]  * Restarting with stat
+2025-06-23 09:24:13,250 [WARNING]  * Debugger is active!
+2025-06-23 09:24:13,258 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:24:13,322 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:24:15,500 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:24:15,617 [INFO]  * Restarting with stat
+2025-06-23 09:24:16,326 [WARNING]  * Debugger is active!
+2025-06-23 09:24:16,326 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:24:16,390 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:24:19,144 [INFO] 127.0.0.1 - - [23/Jun/2025 09:24:19] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:24:19,173 [INFO] 127.0.0.1 - - [23/Jun/2025 09:24:19] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:24:19,175 [INFO] 127.0.0.1 - - [23/Jun/2025 09:24:19] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:24:24,105 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:24:24,109 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:24:24,109 [INFO] 127.0.0.1 - - [23/Jun/2025 09:24:24] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:24:27,057 [INFO] 127.0.0.1 - - [23/Jun/2025 09:24:27] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:24:27,080 [INFO] 127.0.0.1 - - [23/Jun/2025 09:24:27] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:24:27,083 [INFO] 127.0.0.1 - - [23/Jun/2025 09:24:27] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:24:34,848 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:24:34,848 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:24:34,848 [INFO] 127.0.0.1 - - [23/Jun/2025 09:24:34] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:24:56,149 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:24:56,245 [INFO]  * Restarting with stat
+2025-06-23 09:24:56,915 [WARNING]  * Debugger is active!
+2025-06-23 09:24:56,915 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:24:56,987 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:25:05,063 [INFO] 127.0.0.1 - - [23/Jun/2025 09:25:05] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:25:05,095 [INFO] 127.0.0.1 - - [23/Jun/2025 09:25:05] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:25:05,095 [INFO] 127.0.0.1 - - [23/Jun/2025 09:25:05] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:25:11,285 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:25:11,285 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:25:11,313 [INFO] 127.0.0.1 - - [23/Jun/2025 09:25:11] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:25:19,534 [INFO]  * Restarting with stat
+2025-06-23 09:25:20,217 [WARNING]  * Debugger is active!
+2025-06-23 09:25:20,231 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:25:20,296 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:25:24,678 [INFO] 127.0.0.1 - - [23/Jun/2025 09:25:24] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:25:24,859 [INFO] 127.0.0.1 - - [23/Jun/2025 09:25:24] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:25:24,859 [INFO] 127.0.0.1 - - [23/Jun/2025 09:25:24] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:25:24,979 [INFO] 127.0.0.1 - - [23/Jun/2025 09:25:24] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 09:25:31,067 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:25:31,067 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:25:31,084 [INFO] 127.0.0.1 - - [23/Jun/2025 09:25:31] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:26:28,817 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:26:28,919 [INFO]  * Restarting with stat
+2025-06-23 09:26:29,591 [WARNING]  * Debugger is active!
+2025-06-23 09:26:29,607 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:26:29,673 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:30:08,252 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:30:08,348 [INFO]  * Restarting with stat
+2025-06-23 09:30:09,150 [WARNING]  * Debugger is active!
+2025-06-23 09:30:09,150 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:30:09,223 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:30:14,746 [INFO]  * Restarting with stat
+2025-06-23 09:30:15,451 [WARNING]  * Debugger is active!
+2025-06-23 09:30:15,454 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:30:15,530 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:30:17,632 [INFO] 127.0.0.1 - - [23/Jun/2025 09:30:17] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:30:17,763 [INFO] 127.0.0.1 - - [23/Jun/2025 09:30:17] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:30:17,763 [INFO] 127.0.0.1 - - [23/Jun/2025 09:30:17] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:30:17,852 [INFO] 127.0.0.1 - - [23/Jun/2025 09:30:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 09:30:25,028 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:30:25,028 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:30:25,040 [INFO] 127.0.0.1 - - [23/Jun/2025 09:30:25] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:30:41,629 [INFO] 127.0.0.1 - - [23/Jun/2025 09:30:41] "GET / HTTP/1.1" 200 -
+2025-06-23 09:30:41,742 [INFO] 127.0.0.1 - - [23/Jun/2025 09:30:41] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 09:30:41,742 [INFO] 127.0.0.1 - - [23/Jun/2025 09:30:41] "GET /script.js HTTP/1.1" 200 -
+2025-06-23 09:30:42,229 [INFO] 127.0.0.1 - - [23/Jun/2025 09:30:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 09:31:12,607 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed.csv'
+2025-06-23 09:31:12,607 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:31:12,623 [INFO] 127.0.0.1 - - [23/Jun/2025 09:31:12] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:31:48,500 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:31:48,590 [INFO]  * Restarting with stat
+2025-06-23 09:31:49,297 [WARNING]  * Debugger is active!
+2025-06-23 09:31:49,300 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:31:49,366 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:32:19,124 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:32:19,256 [INFO]  * Restarting with stat
+2025-06-23 09:32:20,009 [WARNING]  * Debugger is active!
+2025-06-23 09:32:20,009 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:32:20,076 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:32:25,403 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:32:25,407 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:32:25,486 [INFO] 127.0.0.1 - - [23/Jun/2025 09:32:25] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:32:27,926 [INFO] 127.0.0.1 - - [23/Jun/2025 09:32:27] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:32:27,948 [INFO] 127.0.0.1 - - [23/Jun/2025 09:32:27] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:32:27,948 [INFO] 127.0.0.1 - - [23/Jun/2025 09:32:27] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:32:34,408 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:32:34,408 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:32:34,424 [INFO] 127.0.0.1 - - [23/Jun/2025 09:32:34] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:32:40,493 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed.csv'
+2025-06-23 09:32:40,493 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:32:40,556 [INFO] 127.0.0.1 - - [23/Jun/2025 09:32:40] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:32:43,835 [INFO] 127.0.0.1 - - [23/Jun/2025 09:32:43] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:32:43,840 [INFO] 127.0.0.1 - - [23/Jun/2025 09:32:43] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:32:43,840 [INFO] 127.0.0.1 - - [23/Jun/2025 09:32:43] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:32:51,597 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed.csv'
+2025-06-23 09:32:51,597 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+2025-06-23 09:32:51,597 [INFO] 127.0.0.1 - - [23/Jun/2025 09:32:51] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:33:58,544 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:33:58,650 [INFO]  * Restarting with stat
+2025-06-23 09:33:59,378 [WARNING]  * Debugger is active!
+2025-06-23 09:33:59,378 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:33:59,449 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:34:44,278 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\parser.py', reloading
+2025-06-23 09:34:44,396 [INFO]  * Restarting with stat
+2025-06-23 09:34:45,166 [WARNING]  * Debugger is active!
+2025-06-23 09:34:45,166 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:34:45,246 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:34:46,334 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:34:46,474 [INFO]  * Restarting with stat
+2025-06-23 09:34:47,294 [WARNING]  * Debugger is active!
+2025-06-23 09:34:47,294 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:34:47,358 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:34:49,660 [WARNING]  * Debugger is active!
+2025-06-23 09:34:49,660 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:34:49,721 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:34:55,834 [INFO]  * Restarting with stat
+2025-06-23 09:34:56,580 [WARNING]  * Debugger is active!
+2025-06-23 09:34:56,580 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:34:56,675 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:34:57,953 [INFO] 127.0.0.1 - - [23/Jun/2025 09:34:57] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:34:57,980 [INFO] 127.0.0.1 - - [23/Jun/2025 09:34:57] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:34:57,988 [INFO] 127.0.0.1 - - [23/Jun/2025 09:34:57] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:35:03,850 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:35:03,850 [INFO] Generated code:
+import pandas as pd
+
+# TODO: Implement MISMATCH (L)
+# TODO: Implement MISMATCH (O)
+# TODO: Implement MISMATCH (A)
+# TODO: Implement MISMATCH (D)
+# TODO: Implement MISMATCH (;)
+# TODO: Implement MISMATCH ()
+df = df.drop(columns=['id'])
+# TODO: Implement MISMATCH ()
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:35:03,850 [ERROR] Execution error: unmatched ')' (<string>, line 9)
+Code was:
+import pandas as pd
+
+# TODO: Implement MISMATCH (L)
+# TODO: Implement MISMATCH (O)
+# TODO: Implement MISMATCH (A)
+# TODO: Implement MISMATCH (D)
+# TODO: Implement MISMATCH (;)
+# TODO: Implement MISMATCH ()
+df = df.drop(columns=['id'])
+# TODO: Implement MISMATCH ()
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:35:03,858 [INFO] 127.0.0.1 - - [23/Jun/2025 09:35:03] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:35:07,126 [INFO] 127.0.0.1 - - [23/Jun/2025 09:35:07] "GET /download/app.log HTTP/1.1" 200 -
+2025-06-23 09:36:32,923 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\lexer.py', reloading
+2025-06-23 09:36:33,134 [INFO]  * Restarting with stat
+2025-06-23 09:36:34,297 [WARNING]  * Debugger is active!
+2025-06-23 09:36:34,302 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:36:34,359 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:36:39,779 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\parser.py', reloading
+2025-06-23 09:36:39,888 [INFO]  * Restarting with stat
+2025-06-23 09:36:40,744 [WARNING]  * Debugger is active!
+2025-06-23 09:36:40,748 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:36:40,815 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:36:44,373 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:36:44,373 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:36:46,432 [INFO] Saved processed file: backend\processed\processed_22f1da0b-1ae4-4c8c-ba7b-7460833668ac.csv
+2025-06-23 09:36:46,451 [INFO] 127.0.0.1 - - [23/Jun/2025 09:36:46] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:36:55,590 [INFO] 127.0.0.1 - - [23/Jun/2025 09:36:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-06-23 09:36:55,657 [INFO] 127.0.0.1 - - [23/Jun/2025 09:36:55] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:37:32,559 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:37:32,681 [INFO]  * Restarting with stat
+2025-06-23 09:37:33,457 [WARNING]  * Debugger is active!
+2025-06-23 09:37:33,457 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:37:33,528 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:37:37,078 [INFO] 127.0.0.1 - - [23/Jun/2025 09:37:37] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:37:37,101 [INFO] 127.0.0.1 - - [23/Jun/2025 09:37:37] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:37:37,101 [INFO] 127.0.0.1 - - [23/Jun/2025 09:37:37] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:37:42,949 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:37:42,949 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:37:44,955 [INFO] Saved processed file: backend\processed\processed_bc553fbf-91a9-43f4-a32e-bdc401e92f19.csv
+2025-06-23 09:37:44,971 [INFO] 127.0.0.1 - - [23/Jun/2025 09:37:44] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:37:49,241 [INFO] 127.0.0.1 - - [23/Jun/2025 09:37:49] "GET /download/app.log HTTP/1.1" 200 -
+2025-06-23 09:39:15,635 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:39:15,774 [INFO]  * Restarting with stat
+2025-06-23 09:39:16,538 [WARNING]  * Debugger is active!
+2025-06-23 09:39:16,538 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:39:16,626 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:39:18,794 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:39:18,901 [INFO]  * Restarting with stat
+2025-06-23 09:39:19,663 [WARNING]  * Debugger is active!
+2025-06-23 09:39:19,671 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:39:19,739 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:39:21,350 [INFO] 127.0.0.1 - - [23/Jun/2025 09:39:21] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:39:21,371 [INFO] 127.0.0.1 - - [23/Jun/2025 09:39:21] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:39:21,372 [INFO] 127.0.0.1 - - [23/Jun/2025 09:39:21] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:39:27,987 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:39:27,987 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:39:29,977 [INFO] Saved processed file: backend\processed\processed_d8f5058e-cb34-47dd-be59-43bb6d9fe4ad.csv
+2025-06-23 09:39:29,992 [INFO] 127.0.0.1 - - [23/Jun/2025 09:39:29] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:39:31,921 [INFO] 127.0.0.1 - - [23/Jun/2025 09:39:31] "GET /download/app.log HTTP/1.1" 200 -
+2025-06-23 09:40:01,023 [INFO] 127.0.0.1 - - [23/Jun/2025 09:40:01] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:40:01,042 [INFO] 127.0.0.1 - - [23/Jun/2025 09:40:01] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-06-23 09:40:32,965 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:40:33,072 [INFO]  * Restarting with stat
+2025-06-23 09:40:33,834 [WARNING]  * Debugger is active!
+2025-06-23 09:40:33,836 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:40:33,901 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:40:36,074 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:40:36,185 [INFO]  * Restarting with stat
+2025-06-23 09:40:36,969 [WARNING]  * Debugger is active!
+2025-06-23 09:40:36,979 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:40:37,048 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:40:39,689 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:40:39,689 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:40:41,697 [INFO] Saved processed file: backend\processed\processed_6bbeda91-cafd-498e-be4b-3547c12ad1b6.csv
+2025-06-23 09:40:41,733 [INFO] 127.0.0.1 - - [23/Jun/2025 09:40:41] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:40:43,735 [INFO] 127.0.0.1 - - [23/Jun/2025 09:40:43] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:40:43,771 [INFO] 127.0.0.1 - - [23/Jun/2025 09:40:43] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:40:43,771 [INFO] 127.0.0.1 - - [23/Jun/2025 09:40:43] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:40:43,796 [INFO] 127.0.0.1 - - [23/Jun/2025 09:40:43] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-06-23 09:40:50,560 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:40:50,560 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:40:52,488 [INFO] Saved processed file: backend\processed\processed_990ea3f0-6a16-4f4a-8315-689fcd8ccf85.csv
+2025-06-23 09:40:52,511 [INFO] 127.0.0.1 - - [23/Jun/2025 09:40:52] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:41:01,907 [INFO] Received DSL Script:
+LOAD 'output.csv';
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:41:01,907 [INFO] Generated code:
+import pandas as pd
+
+df = pd.read_csv('output.csv')
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:41:01,907 [ERROR] Execution error: [Errno 2] No such file or directory: 'output.csv'
+Code was:
+import pandas as pd
+
+df = pd.read_csv('output.csv')
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:41:01,918 [INFO] 127.0.0.1 - - [23/Jun/2025 09:41:01] "[31m[1mPOST /run-script HTTP/1.1[0m" 400 -
+2025-06-23 09:41:11,670 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:41:11,670 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:41:13,613 [INFO] Saved processed file: backend\processed\processed_65140886-d326-4556-8fd1-b2362f05d903.csv
+2025-06-23 09:41:13,629 [INFO] 127.0.0.1 - - [23/Jun/2025 09:41:13] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:42:28,491 [INFO] 127.0.0.1 - - [23/Jun/2025 09:42:28] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:42:28,513 [INFO] 127.0.0.1 - - [23/Jun/2025 09:42:28] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:42:28,529 [INFO] 127.0.0.1 - - [23/Jun/2025 09:42:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-06-23 09:42:28,529 [INFO] 127.0.0.1 - - [23/Jun/2025 09:42:28] "GET /script.js HTTP/1.1" 200 -
+2025-06-23 09:42:33,941 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:42:33,941 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:42:35,855 [INFO] Saved processed file: backend\processed\processed_24fa68e7-9ca7-41c0-89b0-8bcc3c20b320.csv
+2025-06-23 09:42:35,887 [INFO] 127.0.0.1 - - [23/Jun/2025 09:42:35] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:43:14,527 [INFO] 127.0.0.1 - - [23/Jun/2025 09:43:14] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:43:14,563 [INFO] 127.0.0.1 - - [23/Jun/2025 09:43:14] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-06-23 09:43:14,571 [INFO] 127.0.0.1 - - [23/Jun/2025 09:43:14] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:43:14,571 [INFO] 127.0.0.1 - - [23/Jun/2025 09:43:14] "GET /script.js HTTP/1.1" 200 -
+2025-06-23 09:43:19,590 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:43:19,590 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:43:21,581 [INFO] Saved processed file: backend\processed\processed_5b3391c3-fe05-478e-bf09-b31cdc23a632.csv
+2025-06-23 09:43:21,599 [INFO] 127.0.0.1 - - [23/Jun/2025 09:43:21] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:43:37,329 [INFO] 127.0.0.1 - - [23/Jun/2025 09:43:37] "GET /download/processed_5b3391c3-fe05-478e-bf09-b31cdc23a632.csv HTTP/1.1" 200 -
+2025-06-23 09:44:50,419 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:44:50,531 [INFO]  * Restarting with stat
+2025-06-23 09:44:51,234 [WARNING]  * Debugger is active!
+2025-06-23 09:44:51,234 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:44:51,306 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:44:53,481 [INFO]  * Detected change in 'D:\\Projects\\DataScript_Compiler - v4\\backend\\app.py', reloading
+2025-06-23 09:44:53,608 [INFO]  * Restarting with stat
+2025-06-23 09:44:54,391 [WARNING]  * Debugger is active!
+2025-06-23 09:44:54,402 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:44:54,473 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:44:56,707 [INFO] 127.0.0.1 - - [23/Jun/2025 09:44:56] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:44:56,729 [INFO] 127.0.0.1 - - [23/Jun/2025 09:44:56] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:44:56,736 [INFO] 127.0.0.1 - - [23/Jun/2025 09:44:56] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 09:45:04,098 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'processed_data.csv';
+2025-06-23 09:45:04,098 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('processed_data.csv', index=False)
+2025-06-23 09:45:05,958 [INFO] Saved processed file: backend\processed\processed_7d6fd76a-70f9-411a-bcdb-5915563743e6.csv
+2025-06-23 09:45:05,988 [INFO] 127.0.0.1 - - [23/Jun/2025 09:45:05] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:45:09,978 [INFO] 127.0.0.1 - - [23/Jun/2025 09:45:09] "GET /download/processed_7d6fd76a-70f9-411a-bcdb-5915563743e6.csv HTTP/1.1" 200 -
+2025-06-23 09:45:25,467 [INFO] 127.0.0.1 - - [23/Jun/2025 09:45:25] "[33mGET /Documentation.txt HTTP/1.1[0m" 404 -
+2025-06-23 09:48:30,486 [INFO] 127.0.0.1 - - [23/Jun/2025 09:48:30] "GET / HTTP/1.1" 200 -
+2025-06-23 09:48:30,512 [INFO] 127.0.0.1 - - [23/Jun/2025 09:48:30] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 09:48:30,512 [INFO] 127.0.0.1 - - [23/Jun/2025 09:48:30] "GET /script.js HTTP/1.1" 200 -
+2025-06-23 09:51:04,971 [INFO]  * Restarting with stat
+2025-06-23 09:51:05,685 [WARNING]  * Debugger is active!
+2025-06-23 09:51:05,685 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:51:05,765 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:51:11,433 [INFO] 127.0.0.1 - - [23/Jun/2025 09:51:11] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 09:51:11,543 [INFO] 127.0.0.1 - - [23/Jun/2025 09:51:11] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:51:11,543 [INFO] 127.0.0.1 - - [23/Jun/2025 09:51:11] "GET /script.js HTTP/1.1" 200 -
+2025-06-23 09:51:11,930 [INFO] 127.0.0.1 - - [23/Jun/2025 09:51:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 09:51:38,420 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'process.csv';
+2025-06-23 09:51:38,420 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('process.csv', index=False)
+2025-06-23 09:51:40,373 [INFO] Saved processed file: backend\processed\processed_0364569b-22eb-429c-9c1a-d9e84784a70c.csv
+2025-06-23 09:51:40,389 [INFO] 127.0.0.1 - - [23/Jun/2025 09:51:40] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 09:51:46,348 [INFO] 127.0.0.1 - - [23/Jun/2025 09:51:46] "GET /download/processed_0364569b-22eb-429c-9c1a-d9e84784a70c.csv HTTP/1.1" 200 -
+2025-06-23 09:55:11,701 [INFO] 127.0.0.1 - - [23/Jun/2025 09:55:11] "GET / HTTP/1.1" 200 -
+2025-06-23 09:55:11,718 [INFO] 127.0.0.1 - - [23/Jun/2025 09:55:11] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 09:55:11,718 [INFO] 127.0.0.1 - - [23/Jun/2025 09:55:11] "GET /script.js HTTP/1.1" 200 -
+2025-06-23 09:58:04,873 [INFO]  * Restarting with stat
+2025-06-23 09:58:05,556 [WARNING]  * Debugger is active!
+2025-06-23 09:58:05,566 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 09:58:05,639 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 09:58:09,406 [INFO] 127.0.0.1 - - [23/Jun/2025 09:58:09] "GET / HTTP/1.1" 200 -
+2025-06-23 09:58:09,697 [INFO] 127.0.0.1 - - [23/Jun/2025 09:58:09] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 09:58:09,697 [INFO] 127.0.0.1 - - [23/Jun/2025 09:58:09] "GET /script.js HTTP/1.1" 200 -
+2025-06-23 09:58:10,038 [INFO] 127.0.0.1 - - [23/Jun/2025 09:58:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 09:58:50,620 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+SAVE 'one.csv';
+2025-06-23 09:58:50,620 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+df.to_csv('one.csv', index=False)
+2025-06-23 09:58:52,777 [INFO] Saved processed file: backend\processed\processed_7c61d2fc-ccd7-4882-98a3-b107295ad169.csv
+2025-06-23 09:58:52,811 [INFO] 127.0.0.1 - - [23/Jun/2025 09:58:52] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 10:00:46,456 [INFO]  * Restarting with stat
+2025-06-23 10:00:47,110 [WARNING]  * Debugger is active!
+2025-06-23 10:00:47,110 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 10:00:47,190 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 10:00:50,508 [INFO] 127.0.0.1 - - [23/Jun/2025 10:00:50] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:00:50,640 [INFO] 127.0.0.1 - - [23/Jun/2025 10:00:50] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 10:00:50,643 [INFO] 127.0.0.1 - - [23/Jun/2025 10:00:50] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:00:51,025 [INFO] 127.0.0.1 - - [23/Jun/2025 10:00:51] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 10:06:16,378 [INFO]  * Restarting with stat
+2025-06-23 10:06:17,046 [WARNING]  * Debugger is active!
+2025-06-23 10:06:17,049 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 10:06:17,109 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 10:06:20,957 [INFO] 127.0.0.1 - - [23/Jun/2025 10:06:20] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:06:21,133 [INFO] 127.0.0.1 - - [23/Jun/2025 10:06:21] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 10:06:21,135 [INFO] 127.0.0.1 - - [23/Jun/2025 10:06:21] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:06:21,589 [INFO] 127.0.0.1 - - [23/Jun/2025 10:06:21] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 10:08:46,323 [INFO]  * Restarting with stat
+2025-06-23 10:08:47,041 [WARNING]  * Debugger is active!
+2025-06-23 10:08:47,047 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 10:08:47,113 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 10:08:50,292 [INFO] 127.0.0.1 - - [23/Jun/2025 10:08:50] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:08:50,397 [INFO] 127.0.0.1 - - [23/Jun/2025 10:08:50] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 10:08:50,400 [INFO] 127.0.0.1 - - [23/Jun/2025 10:08:50] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:08:50,913 [INFO] 127.0.0.1 - - [23/Jun/2025 10:08:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 10:10:37,038 [INFO]  * Restarting with stat
+2025-06-23 10:10:37,722 [WARNING]  * Debugger is active!
+2025-06-23 10:10:37,722 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 10:10:37,799 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 10:10:40,399 [INFO] 127.0.0.1 - - [23/Jun/2025 10:10:40] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:10:40,505 [INFO] 127.0.0.1 - - [23/Jun/2025 10:10:40] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 10:10:40,505 [INFO] 127.0.0.1 - - [23/Jun/2025 10:10:40] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:10:41,003 [INFO] 127.0.0.1 - - [23/Jun/2025 10:10:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 10:13:26,878 [INFO] 127.0.0.1 - - [23/Jun/2025 10:13:26] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:13:26,901 [INFO] 127.0.0.1 - - [23/Jun/2025 10:13:26] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 10:13:26,914 [INFO] 127.0.0.1 - - [23/Jun/2025 10:13:26] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:13:35,879 [INFO]  * Restarting with stat
+2025-06-23 10:13:36,562 [WARNING]  * Debugger is active!
+2025-06-23 10:13:36,562 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 10:13:36,641 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 10:13:37,666 [INFO] 127.0.0.1 - - [23/Jun/2025 10:13:37] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:13:37,704 [INFO] 127.0.0.1 - - [23/Jun/2025 10:13:37] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:13:37,710 [INFO] 127.0.0.1 - - [23/Jun/2025 10:13:37] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:16:05,654 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:05] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:16:05,675 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:05] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 10:16:05,683 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:05] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:16:06,915 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:06] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:16:06,942 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:06] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:16:06,943 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:06] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:16:09,948 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:09] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:16:09,977 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:09] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:16:09,977 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:09] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:16:19,103 [INFO]  * Restarting with stat
+2025-06-23 10:16:19,764 [WARNING]  * Debugger is active!
+2025-06-23 10:16:19,768 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 10:16:19,837 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 10:16:24,301 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:24] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:16:24,568 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:24] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:16:24,568 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:24] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:16:25,023 [INFO] 127.0.0.1 - - [23/Jun/2025 10:16:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 10:17:11,149 [INFO] Received DSL Script:
+LOAD;
+DROP 'id';
+2025-06-23 10:17:11,149 [INFO] Generated code:
+import pandas as pd
+
+# LOAD command without filename ignored
+df = df.drop(columns=['id'])
+2025-06-23 10:17:12,181 [INFO] Saved processed file: backend\processed\processed_03af80bf-c73a-47f2-953c-237b2c84d628.csv
+2025-06-23 10:17:12,249 [INFO] 127.0.0.1 - - [23/Jun/2025 10:17:12] "POST /run-script HTTP/1.1" 200 -
+2025-06-23 10:20:29,750 [INFO]  * Restarting with stat
+2025-06-23 10:20:30,451 [WARNING]  * Debugger is active!
+2025-06-23 10:20:30,467 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 10:20:30,532 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 10:20:33,896 [INFO] 127.0.0.1 - - [23/Jun/2025 10:20:33] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:20:33,904 [INFO] 127.0.0.1 - - [23/Jun/2025 10:20:33] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:20:34,127 [INFO] 127.0.0.1 - - [23/Jun/2025 10:20:34] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:20:34,127 [INFO] 127.0.0.1 - - [23/Jun/2025 10:20:34] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:20:34,140 [INFO] 127.0.0.1 - - [23/Jun/2025 10:20:34] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:20:34,140 [INFO] 127.0.0.1 - - [23/Jun/2025 10:20:34] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:20:35,231 [INFO] 127.0.0.1 - - [23/Jun/2025 10:20:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 10:20:40,184 [INFO] 127.0.0.1 - - [23/Jun/2025 10:20:40] "[33mGET /Documentation.txt HTTP/1.1[0m" 404 -
+2025-06-23 10:25:10,833 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:10] "GET /Documentation.txt HTTP/1.1" 200 -
+2025-06-23 10:25:24,995 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:24] "[36mGET /Documentation.txt HTTP/1.1[0m" 304 -
+2025-06-23 10:25:26,494 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:26] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:25:26,525 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:26] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:25:26,525 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:26] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:25:42,609 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:42] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:25:42,847 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:42] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:25:42,847 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:42] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:25:48,406 [INFO]  * Restarting with stat
+2025-06-23 10:25:49,090 [WARNING]  * Debugger is active!
+2025-06-23 10:25:49,090 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 10:25:49,155 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 10:25:51,583 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:51] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:25:51,719 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:51] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:25:51,725 [INFO] 127.0.0.1 - - [23/Jun/2025 10:25:51] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:26:00,078 [INFO]  * Restarting with stat
+2025-06-23 10:26:00,778 [WARNING]  * Debugger is active!
+2025-06-23 10:26:00,778 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 10:26:00,842 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 10:26:02,618 [INFO] 127.0.0.1 - - [23/Jun/2025 10:26:02] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:26:02,769 [INFO] 127.0.0.1 - - [23/Jun/2025 10:26:02] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:26:02,771 [INFO] 127.0.0.1 - - [23/Jun/2025 10:26:02] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:26:13,850 [INFO] 127.0.0.1 - - [23/Jun/2025 10:26:13] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:26:13,889 [INFO] 127.0.0.1 - - [23/Jun/2025 10:26:13] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:26:13,889 [INFO] 127.0.0.1 - - [23/Jun/2025 10:26:13] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:26:19,913 [INFO] 127.0.0.1 - - [23/Jun/2025 10:26:19] "GET / HTTP/1.1" 200 -
+2025-06-23 10:26:20,029 [INFO] 127.0.0.1 - - [23/Jun/2025 10:26:20] "GET /styles.css HTTP/1.1" 200 -
+2025-06-23 10:26:20,029 [INFO] 127.0.0.1 - - [23/Jun/2025 10:26:20] "GET /script.js HTTP/1.1" 200 -
+2025-06-23 10:26:57,699 [INFO]  * Restarting with stat
+2025-06-23 10:26:58,369 [WARNING]  * Debugger is active!
+2025-06-23 10:26:58,369 [INFO]  * Debugger PIN: 433-028-158
+2025-06-23 10:26:58,433 [INFO]  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-06-23 10:27:00,753 [INFO] 127.0.0.1 - - [23/Jun/2025 10:27:00] "[36mGET / HTTP/1.1[0m" 304 -
+2025-06-23 10:27:00,881 [INFO] 127.0.0.1 - - [23/Jun/2025 10:27:00] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2025-06-23 10:27:00,881 [INFO] 127.0.0.1 - - [23/Jun/2025 10:27:00] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-06-23 10:27:01,328 [INFO] 127.0.0.1 - - [23/Jun/2025 10:27:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-23 10:27:04,631 [INFO] 127.0.0.1 - - [23/Jun/2025 10:27:04] "[33mGET /Documentation.txt HTTP/1.1[0m" 404 -
