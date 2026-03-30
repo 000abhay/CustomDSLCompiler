@@ -1,0 +1,262 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║         C LANGUAGE FILES - IMPORTANCE & OPERATIONS MATRIX                ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+┏━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━↓
+┃   FILE     ┃ IMPORTANCE  ┃   LINES    ┃ MAIN OPERATION         ✓ DONE
+┣━━━━━━━━━━━━╋━━━━━━━━━━━━━━╋━━━━━━━━━━━━╋━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃lexer.h     ┃ ⭐⭐⭐ MUST   ┃ ~50 lines  ┃ Define token types      ✓
+┃            ┃   KNOW      ┃            ┃ 60+ keywords            ✓
+┃            ┃             ┃            ┃ Token structures        ✓
+├────────────┼─────────────┼────────────┼─────────────────────────┤
+┃lexer.c     ┃ ⭐⭐⭐ MUST   ┃ ~200 lines ┃ TOKENIZATION            ✓
+┃            ┃   KNOW      ┃            ┃ • Keyword matching      ✓
+┃   ~CORE~   ┃             ┃            ┃ • String extraction     ✓
+┃            ┃             ┃            ┃ • Operator recognition  ✓
+┃            ┃             ┃            ┃ • Number parsing        ✓
+┃            ┃             ┃            ┃ • Whitespace handling   ✓
+│            │             │            │ • Semicolon detection   ✓
+├────────────┼─────────────┼────────────┼─────────────────────────┤
+┃parser.h    ┃ ⭐⭐⭐ MUST   ┃ ~30 lines  ┃ Define command struct   ✓
+┃            ┃   KNOW      ┃            ┃ ParsedCommand format    ✓
+├────────────┼─────────────┼────────────┼─────────────────────────┤
+┃parser.c    ┃ ⭐⭐⭐ MUST   ┃ ~250 lines ┃ PARSING                 ✓
+┃            ┃   KNOW      ┃            ┃ • Token stream reading  ✓
+┃   ~CORE~   ┃             ┃            ┃ • Command identification✓
+┃            ┃             ┃            ┃ • Parameter extraction  ✓
+┃            ┃             ┃            ┃ • JSON generation       ✓
+┃            ┃             ┃            ┃ • Multi-param handling  ✓
+│            │             │            │ • Keyword-based parsing ✓
+├────────────┼─────────────┼────────────┼─────────────────────────┤
+┃jni_bridge.h┃ ⭐⭐ GOOD    ┃ ~20 lines  ┃ JNI declarations        ✓
+┃            ┃ TO KNOW     ┃            ┃ Java function signatures✓
+├────────────┼─────────────┼────────────┼─────────────────────────┤
+┃jni_bridge.c┃ ⭐⭐ GOOD    ┃ ~100 lines ┃ JNI BRIDGE              ✓
+┃            ┃ TO KNOW     ┃            ┃ • Receive strings       ✓
+┃            ┃             ┃            ┃ • Call C functions      ✓
+┃            ┃             ┃            ┃ • Convert to JSON       ✓
+┃            ┃             ┃            ┃ • Return to Java        ✓
+├────────────┼─────────────┼────────────┼─────────────────────────┤
+┃CMakeLists. ┃ ⭐ HELPFUL  ┃ ~30 lines  ┃ BUILD CONFIGURATION     ✓
+┃txt         ┃ REFERENCE   ┃            ┃ • Find JNI              ✓
+┃            ┃             ┃            ┃ • Compile .c files      ✓
+┃            ┃             ┃            ┃ • Link libraries        ✓
+┃            ┃             ┃            ┃ • Create .so library    ✓
+└────────────┴─────────────┴────────────┴─────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║           OPERATIONS PERFORMED - DETAILED BREAKDOWN                      ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+LEXER.C OPERATIONS (200 lines):
+┌─────────────────────────────────────────────────────────────────────────┐
+
+1. KEYWORD MATCHING - Recognizes 50+ DSL commands
+   ├─ if (strcmp(word, "LOAD") == 0) return TOK_LOAD;
+   ├─ if (strcmp(word, "DROP") == 0) return TOK_DROP;
+   ├─ if (strcmp(word, "SAVE") == 0) return TOK_SAVE;
+   ├─ if (strcmp(word, "FILTER") == 0) return TOK_FILTER;
+   ├─ ... 46 more command checks
+   └─ else return TOK_IDENTIFIER;
+
+2. STRING EXTRACTION - Handles quoted text
+   ├─ Input: SAVE 'output.csv';
+   ├─ Detects: Single/double quotes
+   ├─ Extracts: Text between quotes
+   └─ Creates: {TOK_STRING, "output.csv"}
+
+3. OPERATOR RECOGNITION - Handles comparison/logical operators
+   ├─ Characters: < > = ! & | + - * / %
+   ├─ Creates: {TOK_OPERATOR, "<"}
+   └─ Used in: FILTER conditions
+
+4. NUMBER PARSING - Extracts numeric values
+   ├─ Input: HEAD 5;
+   ├─ Detects: Digits + decimal points
+   ├─ Creates: {TOK_NUMBER, "5"}
+   └─ Used in: HEAD, TAIL, PERCENTILE commands
+
+5. WHITESPACE HANDLING - Skips non-significant spaces
+   ├─ Skips: Spaces, tabs, newlines
+   ├─ Preserves: Semantic grouping
+   └─ Result: Clean token stream
+
+6. SEMICOLON DETECTION - Marks command boundaries
+   ├─ Input: DROP 'col1'; DROP 'col2';
+   ├─ Creates: {TOK_SEMICOLON, ";"}
+   └─ Purpose: Separate commands
+
+7. MEMORY MANAGEMENT - Allocates/manages memory
+   ├─ malloc() - Allocate token storage
+   ├─ realloc() - Expand on demand
+   └─ strdup() - Copy string values
+
+EXAMPLE TRACE:
+  Input: "DROP 'age';"
+  ├─ Scan 'D': isalpha=true → start identifier
+  ├─ Read "DROP" → match_keyword() → TOK_DROP
+  ├─ Scan ''': quote detected → start string
+  ├─ Read "age" → TOK_STRING
+  ├─ Scan ''': quote ended
+  ├─ Scan ';': semicolon → TOK_SEMICOLON
+  └─ Output: [{DROP}, {STRING,"age"}, {SEMICOLON}]
+
+└─────────────────────────────────────────────────────────────────────────┘
+
+PARSER.C OPERATIONS (250 lines):
+┌─────────────────────────────────────────────────────────────────────────┐
+
+1. COMMAND TYPE IDENTIFICATION - Switch on first token
+   switch (tok->type) {
+       case TOK_LOAD: ... break;
+       case TOK_SAVE: ... break;
+       case TOK_DROP: ... break;
+       case TOK_FILTER: ... break;
+       case TOK_RENAME: ... break;
+       case TOK_GROUPBY: ... break;
+       ... etc
+   }
+
+2. SINGLE PARAMETER EXTRACTION
+   ├─ Pattern: COMMAND 'param'
+   ├─ Example: DROP 'age'
+   ├─ Process:
+   │  1. Skip command token
+   │  2. Peek at next token
+   │  3. If TOK_STRING, extract value
+   │  4. Create args: {"column": "age"}
+   └─ Result: {"command": "DROP", "args": {"column": "age"}}
+
+3. MULTIPLE PARAMETER EXTRACTION (WITH KEYWORDS)
+   ├─ Pattern: COMMAND 'param1' KEYWORD 'param2'
+   ├─ Example: RENAME 'old' TO 'new'
+   ├─ Process:
+   │  1. Skip RENAME token
+   │  2. Get 'old' (first parameter)
+   │  3. Check for TO token
+   │  4. Get 'new' (second parameter)
+   │  5. Create args with both
+   └─ Result: {"old_name": "old", "new_name": "new"}
+
+4. KEYWORD-BASED PARAMETER HANDLING
+   ├─ Pattern: COMMAND 'param' AGG 'func'
+   ├─ Example: GROUPBY 'dept' AGG 'sum'
+   ├─ Process:
+   │  1. Extract column name
+   │  2. Look for AGG token
+   │  3. Extract aggregation function
+   │  4. Create structured args
+   └─ Result: {"column": "dept", "agg_func": "sum"}
+
+5. CONDITION STRING COLLECTION
+   ├─ Pattern: COMMAND 'condition...';
+   ├─ Example: FILTER 'age > 30 AND dept = sales';
+   ├─ Process:
+   │  1. Read tokens until semicolon
+   │  2. Concatenate with spaces
+   │  3. Store as condition string
+   └─ Result: {"condition": "age > 30 AND dept = sales"}
+
+6. JSON GENERATION - Convert to JSON format
+   static char* parser_generate_json(ParsedCommandList *cmd_list) {
+       // Build: "[{"command":"...", "args":{...}}, ...]"
+       // For each command:
+       //   - Add "command": "COMMAND_NAME"
+       //   - Add "args": {JSON_ARGS}
+       // Return JSON string
+   }
+
+7. TOKEN STREAM VALIDATION
+   ├─ Check bounds: current < tokens->count
+   ├─ Detect end: TOK_EOF
+   ├─ Handle incomplete: Return default args
+   └─ Graceful degradation: Never crash
+
+EXAMPLE TRACE:
+  Input: Token stream for "RENAME 'old' TO 'new';"
+  ├─ parser_peek() → TOK_RENAME
+  ├─ parser_next() → skip RENAME
+  ├─ parser_peek() → TOK_STRING ("old")
+  ├─ parser_next() → get "old"
+  ├─ parser_peek() → TOK_TO
+  ├─ parser_next() → skip TO
+  ├─ parser_peek() → TOK_STRING ("new")
+  ├─ parser_next() → get "new"
+  ├─ Create command: {"command": "RENAME", "args": {...}}
+  └─ Output: {"old_name": "old", "new_name": "new"}
+
+└─────────────────────────────────────────────────────────────────────────┘
+
+JNI_BRIDGE.C OPERATIONS (100 lines):
+┌─────────────────────────────────────────────────────────────────────────┐
+
+1. JAVA STRING CONVERSION
+   ├─ Receive: jstring from Java
+   ├─ Convert: GetStringUTFChars() → C string
+   └─ Use: Pass to C functions
+
+2. C FUNCTION INVOCATION
+   ├─ Call lexer: TokenList* tokens = lexer_tokenize(c_input);
+   ├─ Call parser: ParseList* cmds = parser_parse(tokens);
+   └─ Get results in C format
+
+3. JSON CONVERSION
+   ├─ Token Array → JSON: tokens_to_json()
+   ├─ Command Array → JSON: parser_generate_json()
+   └─ String format: "[{...}, {...}]"
+
+4. RETURN TO JAVA
+   ├─ Create Java string: NewStringUTF(json_string)
+   ├─ Free C memory: free(), lexer_free_tokens()
+   ├─ Release input: ReleaseStringUTFChars()
+   └─ Return jstring to Java
+
+EXAMPLE FLOW:
+  Java calls: bridge.parse("DROP 'age';")
+    ↓
+  JNI receives: jstring parameter
+    ↓
+  Convert to C: const char* c_input = GetStringUTFChars(...)
+    ↓
+  Call lexer: TokenList* tokens = lexer_tokenize(c_input)
+    ↓
+  Call parser: ParsedCommandList* cmds = parser_parse(tokens)
+    ↓
+  Generate JSON: char* json = parser_generate_json(cmds)
+    ↓
+  Create Java string: jstring result = NewStringUTF(json)
+    ↓
+  Cleanup: free(json), parser_free_commands(cmds), etc
+    ↓
+  Return: jstring to Java
+
+└─────────────────────────────────────────────────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║           QUICK START - WHICH FILE TO READ FIRST                         ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+For BEGINNERS:
+  1. Start: C_LANGUAGE_GUIDE.md (what you just read!)
+  2. Then: Look at lexer.h (see token types)
+  3. Then: Scan lexer.c match_keyword() function (50 lines)
+  4. Then: Scan parser.h (understand command structure)
+
+For INTERMEDIATE:
+  1. Study: Complete lexer.c (understand tokenization flow)
+  2. Study: Complete parser.c (understand parsing logic)
+  3. Trace: Through example DSL script
+  4. Understand: How tokens become commands
+
+For ADVANCED:
+  1. Modify: Add new DSL commands to lexer.c
+  2. Extend: Add new parsing logic in parser.c
+  3. Optimize: Improve memory management
+  4. Integrate: Other data processing libraries
+
+KEY INSIGHT:
+  ✓ Lexer.c is simpler → Focus on string matching
+  ✓ Parser.c is more complex → Focus on control flow
+  ✓ Both are high-performance → Optimized C code
+  ✓ Total: Only 600 lines of production code!
+
