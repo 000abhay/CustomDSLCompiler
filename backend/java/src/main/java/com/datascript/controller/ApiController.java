@@ -30,50 +30,38 @@ public class ApiController {
     private FileStorageService fileStorageService;
 
     /**
-     * Serve the main HTML page
-     */
-    @GetMapping("/")
-    public String index() {
-        return "forward:/index.html";
-    }
-
-    /**
      * Serve Documentation
      */
     @GetMapping("/Documentation.txt")
     @ResponseBody
     public String documentation() {
-        return """
-                ===== DataScript DSL Documentation =====
-
-                LOAD;           - Load CSV file
-                SAVE 'filename'; - Save output file
-                DROP 'column';   - Drop a column
-                FILTER 'condition'; - Filter rows
-                RENAME 'old' TO 'new'; - Rename column
-                DROPNA;         - Remove null values
-                FILLNA 'value'; - Fill null values
-                HEAD 5;         - First N rows
-                TAIL 5;         - Last N rows
-                SORT 'column';  - Sort by column
-                UNIQUE 'column'; - Get unique values
-                UPPER 'column'; - Convert to uppercase
-                LOWER 'column'; - Convert to lowercase
-                STRIP 'column'; - Remove whitespace
-                REPLACE 'column' 'old' 'new'; - Replace values
-                GROUPBY 'column' AGG 'sum'; - Group and aggregate
-                DROP_DUPLICATES; - Remove duplicate rows
-                DESCRIBE;       - Get basic statistics
-                COLUMNS;        - List all columns
-                SHAPE;          - Get dimensions
-
-                Example:
-                LOAD;
-                DROP 'unnecessary_column';
-                FILTER 'age > 30';
-                GROUPBY 'department' AGG 'count';
-                SAVE 'output.csv';
-                """;
+        return "===== DataScript DSL Documentation =====\n\n"
+                + "LOAD;           - Load CSV file\n"
+                + "SAVE 'filename'; - Save output file\n"
+                + "DROP 'column';   - Drop a column\n"
+                + "FILTER 'condition'; - Filter rows\n"
+                + "RENAME 'old' TO 'new'; - Rename column\n"
+                + "DROPNA;         - Remove null values\n"
+                + "FILLNA 'value'; - Fill null values\n"
+                + "HEAD 5;         - First N rows\n"
+                + "TAIL 5;         - Last N rows\n"
+                + "SORT 'column';  - Sort by column\n"
+                + "UNIQUE 'column'; - Get unique values\n"
+                + "UPPER 'column'; - Convert to uppercase\n"
+                + "LOWER 'column'; - Convert to lowercase\n"
+                + "STRIP 'column'; - Remove whitespace\n"
+                + "REPLACE 'column' 'old' 'new'; - Replace values\n"
+                + "GROUPBY 'column' AGG 'sum'; - Group and aggregate\n"
+                + "DROP_DUPLICATES; - Remove duplicate rows\n"
+                + "DESCRIBE;       - Get basic statistics\n"
+                + "COLUMNS;        - List all columns\n"
+                + "SHAPE;          - Get dimensions\n\n"
+                + "Example:\n"
+                + "LOAD;\n"
+                + "DROP 'unnecessary_column';\n"
+                + "FILTER 'age > 30';\n"
+                + "GROUPBY 'department' AGG 'count';\n"
+                + "SAVE 'output.csv';";
     }
 
     /**
@@ -105,7 +93,8 @@ public class ApiController {
             // Return success response
             Map<String, Object> response = new HashMap<>();
             response.put("success", true);
-            response.put("filename", new Path[]{Paths.get(processedFile)}.toString());
+            String filename = Paths.get(processedFile).getFileName().toString();
+            response.put("filename", filename);
 
             return ResponseEntity.ok(response);
 
